@@ -11,7 +11,7 @@ st.markdown("""<style>
 @import url('https://fonts.googleapis.com/css2?family=Anton&family=Source+Sans+3:wght@400;600&display=swap');
 html,body,.stApp,.stApp p,.stApp li,.stApp label,.stApp button{font-family:'Source Sans 3',sans-serif}
 .stApp h1,.stApp h2,.stApp h3{font-family:'Anton',sans-serif;font-weight:400;letter-spacing:.02em;text-transform:uppercase;text-align:center;color:#FADFE1;padding:0 0 8px}
-.stApp h1{font-size:72px;line-height:80px}.stApp h2{font-size:24px;line-height:32px;margin-top:32px}.stApp h3{font-size:20px;line-height:28px}
+.stApp h1{font-size:72px;line-height:80px}.stApp h2{font-size:36px;line-height:32px;margin-top:32px}.stApp h3{font-size:20px;line-height:28px}
 .block-container{max-width:1120px;padding:64px 24px}
 .stApp button,div[data-testid="stVerticalBlockBorderWrapper"],div[data-baseweb="select"]>div,div[data-testid="stAlertContainer"]{border-radius:8px}
 .tag{display:inline-block;padding:4px 8px;border-radius:8px;font-size:14px;line-height:16px;margin:0 8px 8px 0;background:#4F0D10;color:#FADFE1}
